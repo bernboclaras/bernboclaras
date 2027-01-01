@@ -117,6 +117,29 @@ body{font-family:'Inter',sans-serif;background:var(--lightbg);color:var(--navy)}
 .rank-cell.me .pos{color:var(--green)}
 .rank-cell.me .nm{color:var(--navy);font-weight:600}
 @media(max-width:560px){.rank-cell{font-size:0.64rem}.featured h2{font-size:1.15rem}}
+.kit{background:var(--navy);padding:3rem 2rem;position:relative;overflow:hidden}
+.kit-inner{max-width:800px;margin:0 auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:2.5rem;align-items:center}
+.kit-cover{width:100%;display:block;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
+.kit .section-label{color:#7fc4d1}
+.kit h2{font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:700;line-height:1.25;color:var(--white);margin-bottom:.7rem}
+.kit h2 span{color:var(--green)}
+.kit p{font-size:.9rem;line-height:1.7;color:#cfd9e2}
+.kit ul{list-style:none;margin:.9rem 0 1.3rem}
+.kit li{display:flex;gap:9px;font-size:.88rem;line-height:1.55;color:var(--white);margin-bottom:.45rem}
+.kit li i{color:var(--green);font-size:17px;line-height:1.35;flex-shrink:0}
+.kit-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.kit-form label{font-size:.78rem;font-weight:500;color:var(--white)}
+.kit-form input{display:block;width:100%;min-height:46px;margin-top:5px;padding:0 13px;font:400 16px 'Inter',sans-serif;color:var(--navy);background:var(--white);border:1px solid var(--border);border-radius:4px}
+.kit-form button{grid-column:1/-1;min-height:48px;background:var(--green);color:var(--navy);font-family:'Poppins',sans-serif;font-size:.92rem;font-weight:600;border:0;border-radius:4px;cursor:pointer}
+.kit-form button:hover{background:#4dd490}
+.kit-form :focus-visible{outline:3px solid #7fc4d1;outline-offset:2px}
+.kit .kit-note{grid-column:1/-1;font-size:.78rem;line-height:1.55}
+.kit-done{background:rgba(255,255,255,.08);border-left:4px solid var(--green);border-radius:4px;padding:1.1rem 1.2rem}
+.kit-done h3{font-family:'Poppins',sans-serif;font-size:1.05rem;color:var(--white);margin-bottom:.3rem}
+.kit-done a{color:var(--green);font-weight:500}
+.kit .g-recaptcha{grid-column:1/-1;min-height:78px}
+.kit [hidden]{display:none}
+@media(max-width:640px){.kit{padding:2.5rem 1.25rem}.kit-inner{grid-template-columns:minmax(0,1fr);gap:1.6rem}.kit-cover{width:150px}.kit-form{grid-template-columns:minmax(0,1fr)}}
 </style>
 </head>
 <body>
@@ -154,6 +177,48 @@ body{font-family:'Inter',sans-serif;background:var(--lightbg);color:var(--navy)}
     </div>
   </div>
 </div>
+<div class="kit" id="free-kit">
+  <div class="kit-inner">
+    <img class="kit-cover" src="kit-cover.jpg" alt="First page of The Client and Community Care Kit">
+    <div>
+      <div class="section-label">Free guide</div>
+      <h2>The Client and <span>Community Care</span> Kit</h2>
+      <p>When your week gets busy, posting and follow up are often the first things to slip. This guide gives you a simple system for staying consistent.</p>
+      <ul>
+        <li><i class="ti ti-check"></i>Five follow up emails to copy and make your own</li>
+        <li><i class="ti ti-check"></i>A plan for your new client's first 30 days</li>
+        <li><i class="ti ti-check"></i>A weekly rhythm to keep your community cared for</li>
+      </ul>
+      <form class="kit-form" id="kit-form" action="https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/subscribe" method="post">
+        <label for="kit-name">First name<input id="kit-name" name="fields[name]" autocomplete="given-name" required></label>
+        <label for="kit-email">Email<input id="kit-email" name="fields[email]" type="email" autocomplete="email" required></label>
+        <div class="g-recaptcha" data-sitekey="6Lf1KHQUAAAAAFNKEX1hdSWCS3mRMv4FlFaNslaD"></div>
+        <button type="submit">Send me the free kit</button>
+        <input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
+        <p class="kit-note" id="kit-error" role="alert" hidden>Something went wrong. Please check the "I'm not a robot" box and try again, or use the email link at the bottom of this page.</p>
+        <p class="kit-note">I'll email you the kit and an occasional helpful note. Unsubscribe anytime.</p>
+      </form>
+      <div class="kit-done" id="kit-done" role="status" hidden>
+        <h3>Thank you. Please check your inbox.</h3>
+        <p>Confirm your email address and the kit will be sent to you. Would you like help setting it up? <a href="https://calendly.com/bernboclaras/30min" target="_blank" rel="noopener">Book a discovery call</a></p>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="https://www.google.com/recaptcha/api.js" async defer></script>
+<script>
+fetch('https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/takel').catch(function(){});
+(function(){
+  var f=document.getElementById('kit-form'),err=document.getElementById('kit-error'),b=f.querySelector('button');
+  f.addEventListener('submit',function(e){
+    e.preventDefault();err.hidden=true;b.disabled=true;b.textContent='Sending...';
+    fetch(f.action,{method:'POST',body:new FormData(f)}).then(function(r){return r.json()}).then(function(d){
+      if(!d.success)throw 0;
+      f.hidden=true;document.getElementById('kit-done').hidden=false;
+    }).catch(function(){err.hidden=false;b.disabled=false;if(window.grecaptcha)grecaptcha.reset();b.textContent='Send me the free kit'});
+  });
+})();
+</script>
 <div class="section">
   <div class="section-label">What I do</div>
   <h2>Services I offer</h2>
