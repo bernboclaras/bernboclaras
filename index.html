@@ -2,123 +2,61 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Bern Boclaras | Executive Admin VA</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bern Boclaras | Client Care for Coaches</title>
+<meta name="description" content="I handle the follow up, emails, content and community for coaches, so clients keep hearing from you between sessions.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css">
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--navy:#0F2A44;--teal:#2F7F8F;--green:#3FBF7F;--lightbg:#f4f6f8;--white:#ffffff;--muted:#6b7a8d;--border:#dde4ea}
-body{font-family:'Inter',sans-serif;background:var(--lightbg);color:var(--navy)}
-.hero{background:var(--white);padding:2.5rem 2rem;text-align:center;border-bottom:1px solid var(--border);position:relative}
-.dot-grid{position:absolute;top:1.5rem;right:1.5rem;display:grid;grid-template-columns:repeat(4,6px);gap:5px}
-.dot-grid span{width:6px;height:6px;border-radius:50%;background:#c8d4de;display:block}
-.logo-sub{font-size:0.72rem;letter-spacing:1.5px;color:var(--teal);text-transform:uppercase;font-weight:500;margin-bottom:1.8rem}
-.hero-left-bar{display:inline-block;border-left:4px solid var(--teal);padding-left:1rem;text-align:left;margin-bottom:1.2rem}
-.hero h1{font-family:'Poppins',sans-serif;font-size:1.9rem;font-weight:800;line-height:1.15;color:var(--navy);text-transform:uppercase}
-.hero h1 span{color:var(--green)}
-.hero-sub{font-size:0.88rem;color:var(--muted);margin:0.8rem auto 0;max-width:420px;line-height:1.7;font-weight:300}
-.hero-sub span{color:var(--teal);font-weight:500}
-.icons-wrap{background:var(--white);border-bottom:1px solid var(--border)}
-.icons-bar{padding:1.5rem 2rem;display:flex;justify-content:center;flex-wrap:wrap;max-width:800px;margin:0 auto}
-.icon-item{flex:1;min-width:110px;text-align:center;padding:0.5rem 0.8rem;border-right:1px solid var(--border)}
-.icon-item:last-child{border-right:none}
-.icon-circle{width:44px;height:44px;border-radius:50%;background:var(--lightbg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin:0 auto 8px;font-size:20px;color:var(--teal)}
-.icon-item .lbl{font-family:'Poppins',sans-serif;font-size:0.7rem;font-weight:700;color:var(--navy);text-transform:uppercase;letter-spacing:0.5px;line-height:1.3}
-.icon-item .sub{font-size:0.68rem;color:var(--green);font-weight:500;text-transform:uppercase;letter-spacing:0.5px}
-.section{padding:2.5rem 2rem;max-width:800px;margin:0 auto}
-.section-label{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);font-weight:500;margin-bottom:0.4rem}
-.section h2{font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:1.5rem}
-.services-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
-.svc-card{background:var(--white);border:1px solid var(--border);border-radius:8px;padding:1.3rem;border-top:3px solid var(--teal)}
-.svc-icon{font-size:20px;color:var(--teal);margin-bottom:8px}
-.svc-card h3{font-family:'Poppins',sans-serif;font-size:0.83rem;font-weight:600;color:var(--navy);margin-bottom:5px}
-.svc-card p{font-size:0.77rem;color:var(--muted);line-height:1.65}
-.portfolio-section{background:var(--white);padding:2.5rem 2rem}
-.portfolio-inner{max-width:800px;margin:0 auto}
-.portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
-.port-card{background:var(--lightbg);border:1px solid var(--border);border-radius:8px;overflow:hidden}
-.port-thumb{height:110px;background:var(--lightbg);display:flex;align-items:center;justify-content:center;border-bottom:1px solid var(--border);position:relative}
-.port-thumb i{font-size:32px;color:var(--border)}
-.port-badge{position:absolute;top:8px;left:8px;background:var(--teal);color:var(--white);font-size:10px;font-weight:600;padding:3px 8px;border-radius:3px;letter-spacing:0.5px;font-family:'Poppins',sans-serif}
-.port-body{padding:1rem;background:var(--white)}
-.port-body h3{font-family:'Poppins',sans-serif;font-size:0.83rem;font-weight:600;color:var(--navy);margin-bottom:4px}
-.port-body p{font-size:0.75rem;color:var(--muted);line-height:1.55}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+:root{--navy:#0F2A44;--teal:#2F7F8F;--green:#3FBF7F;--lightbg:#eef4f4;--white:#fff;--muted:#55657a;--border:#d5dfe5}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{color-scheme:light;font:400 16px/1.6 'Inter',sans-serif;background:#fff;color:var(--navy);overflow-x:clip}
+h1,h2,h3{font-family:'Poppins',sans-serif;line-height:1.15;text-wrap:balance}
+h2{font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:700;letter-spacing:-.01em}h3{font-size:1.08rem;font-weight:600;line-height:1.3}
+img{max-width:100%;display:block}a{color:inherit}:focus-visible{outline:3px solid #7fc4d1;outline-offset:2px}
+.w{max-width:1120px;margin:auto;padding-inline:max(5vw,20px)}.band{padding-block:clamp(48px,7vw,88px)}
+.lead{color:var(--muted);max-width:60ch;margin-top:.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:600 .95rem 'Poppins',sans-serif;text-decoration:none;background:var(--green);color:var(--navy)}.btn:hover{background:#4dd490}
+.btn.alt{background:none;color:inherit;border:1.5px solid currentColor}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--border)}
+nav .w{display:flex;align-items:center;gap:26px;min-height:62px}nav b{font:700 1.05rem 'Poppins',sans-serif;margin-right:auto}nav a{text-decoration:none;font-size:.95rem}nav .btn{min-height:42px;padding:0 16px;font-size:.88rem}
+.hero{background:var(--navy);color:#fff}.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.hero h1{font-size:clamp(2.1rem,4.9vw,3.25rem);font-weight:800;line-height:1.07;letter-spacing:-.02em}
+.hero p{color:#d3dee7;font-size:1.08rem;max-width:50ch;margin:1.2rem 0 1.7rem}.cta{display:flex;flex-wrap:wrap;gap:12px}
+.who{display:flex;align-items:center;gap:12px;margin-top:1.9rem;font-size:.92rem;color:#d3dee7;line-height:1.4}.who img{width:54px;height:54px;border-radius:50%;object-fit:cover;flex:none}.who b{color:#fff}
+.feed{background:#fff;color:var(--navy);border-radius:14px;padding:22px 22px 18px;box-shadow:0 24px 60px rgba(0,0,0,.32)}.feed h2{font-size:1.1rem}
+.feed ol{list-style:none;margin-top:14px;position:relative}.feed li{display:grid;grid-template-columns:38px 1fr;gap:12px;padding:9px 0;align-items:center;position:relative}
+.feed li+li::before{content:"";position:absolute;left:18px;top:-9px;height:18px;width:2px;background:var(--border)}
+.feed i{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:#e2f5ec;color:#16653f;font-size:19px;position:relative}
+.feed span{display:block;font-size:.82rem;color:var(--muted)}.feed b{font-weight:500;font-size:.96rem;line-height:1.35;display:block}.feed small{display:block;font-size:.82rem;color:var(--muted);margin-top:8px}
+.gaps{margin-top:2rem;border-top:2px solid var(--navy)}.gap{display:grid;grid-template-columns:.8fr 1fr 1fr;gap:12px 32px;padding:20px 0;border-bottom:1px solid var(--border)}
+.gap p{font-size:.97rem}.gap p span{display:block;font-size:.84rem;font-weight:500;color:var(--muted)}.gap .ok span{color:#1d6d7c}.gap .no{color:var(--muted)}
+.tint{background:var(--lightbg)}.svc{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 48px;margin-top:2.2rem}.svc div{display:grid;grid-template-columns:46px 1fr;grid-template-rows:auto 1fr;gap:4px 16px}.svc i{grid-row:span 2;width:46px;height:46px;border-radius:10px;background:var(--teal);color:#fff;display:grid;place-items:center;font-size:23px}.svc p{color:var(--muted);font-size:.97rem}
+.tools{margin-top:2.2rem;padding-top:1.3rem;border-top:1px solid #c5d5d8;font-size:.97rem}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:2rem;list-style:none}.steps li{border-top:4px solid var(--green);padding-top:14px}.steps p{color:var(--muted);font-size:.97rem;margin-top:4px}
+.work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px;margin-top:2rem}.work img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--border);border-radius:8px;background:#fff;margin-bottom:12px}.work span{font-size:.84rem;color:#1d6d7c;font-weight:500}.work p{font-size:.93rem;color:var(--muted);margin-top:3px}
+.press{border-block:1px solid var(--border)}.press .w{display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px;padding-block:26px}.press b{font:800 1.2rem 'Poppins',sans-serif}.press p{flex:1 1 320px;font-size:.97rem}.press a{font-weight:500;color:#1d6d7c}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}.about p{margin-top:1rem}.video{position:relative;aspect-ratio:4/3;background:var(--navy);border-radius:12px;overflow:hidden}
+details{margin-top:2.4rem;border-top:1px solid var(--border);padding-top:1.1rem}summary{cursor:pointer;font:600 1.05rem 'Poppins',sans-serif;min-height:44px}details .timeline{margin-top:1.2rem}
+.posts{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.8rem;padding-bottom:12px}.posts a{flex:0 0 min(270px,74vw);scroll-snap-align:start}.posts img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--border)}
+.end{background:var(--navy);color:#fff}.end .w{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.end p{color:#d3dee7;margin-top:.6rem;max-width:56ch}
+footer{padding:26px 0;font-size:.92rem;color:var(--muted)}footer .w{display:flex;flex-wrap:wrap;gap:10px 24px}footer span{margin-right:auto}
 .timeline{position:relative;padding-left:1.5rem}
 .timeline::before{content:'';position:absolute;left:0;top:6px;bottom:6px;width:2px;background:var(--border)}
 .tl-item{position:relative;margin-bottom:2rem;padding-left:1rem}
 .tl-item:last-child{margin-bottom:0}
 .tl-dot{position:absolute;left:-1.55rem;top:4px;width:12px;height:12px;border-radius:50%;background:var(--teal);border:2px solid var(--white);box-shadow:0 0 0 2px var(--teal)}
 .tl-current .tl-dot{background:var(--green);box-shadow:0 0 0 2px var(--green)}
-.tl-date{font-size:0.72rem;color:var(--teal);font-weight:500;letter-spacing:0.5px;margin-bottom:3px;text-transform:uppercase}
+.tl-date{font-size:.84rem;color:var(--teal);font-weight:500;letter-spacing:0.5px;margin-bottom:3px;text-transform:uppercase}
 .tl-current .tl-date{color:var(--green)}
 .tl-role{font-family:'Poppins',sans-serif;font-size:0.92rem;font-weight:700;color:var(--navy);margin-bottom:2px}
-.tl-company{font-size:0.8rem;color:var(--muted);font-weight:500;margin-bottom:6px}
-.tl-desc{font-size:0.8rem;color:#444;line-height:1.7;font-weight:300}
+.tl-company{font-size:.93rem;color:var(--muted);font-weight:500;margin-bottom:6px}
+.tl-desc{font-size:.93rem;color:#444;line-height:1.7;font-weight:300}
 .tl-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
-.tl-tag{background:var(--lightbg);border:1px solid var(--border);border-radius:3px;font-size:0.7rem;color:var(--navy);padding:3px 8px;font-weight:500}
-.divider{border:none;border-top:1px solid var(--border);margin:0 2rem}
-.about{background:var(--white)}
-.about .inner{max-width:800px;margin:0 auto;padding:2.5rem 2rem}
-.about p{font-size:0.88rem;color:#3a3a3a;line-height:1.8;margin-bottom:0.9rem;font-weight:300}
-.about p strong{color:var(--navy);font-weight:600}
-.stats{display:flex;gap:2rem;margin-top:1.5rem;flex-wrap:wrap}
-.stat .num{font-family:'Poppins',sans-serif;font-size:1.6rem;color:var(--teal);font-weight:700}
-.stat .lbl{font-size:11px;color:var(--muted);letter-spacing:1px;text-transform:uppercase}
-.cta-band{background:var(--navy);padding:2.5rem 2rem;position:relative;overflow:hidden}
-.cta-band::before{content:'';position:absolute;bottom:-40px;right:-20px;width:200px;height:200px;border-radius:50%;background:rgba(47,127,143,0.1)}
-.cta-inner{max-width:800px;margin:0 auto;display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
-.cta-arrow{width:48px;height:48px;border-radius:50%;background:var(--green);display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--white);flex-shrink:0}
-.cta-text{flex:1}
-.cta-text h3{font-family:'Poppins',sans-serif;font-size:0.95rem;font-weight:700;color:var(--white);text-transform:uppercase;letter-spacing:0.5px;margin-bottom:3px}
-.cta-text h3 span{color:var(--green)}
-.cta-text p{font-size:0.82rem;color:rgba(255,255,255,0.6);font-weight:300}
-.cta-btn{background:var(--green);color:var(--navy);font-family:'Poppins',sans-serif;font-size:0.85rem;font-weight:600;padding:11px 22px;border-radius:4px;border:none;cursor:pointer;white-space:nowrap;text-decoration:none;display:inline-block}
-.cta-btn:hover{background:#4dd490}
-.contact-links{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;padding:2rem;background:var(--white);border-top:1px solid var(--border)}
-.contact-link{display:flex;align-items:center;gap:8px;padding:10px 20px;border:1px solid var(--border);border-radius:4px;color:var(--navy);font-size:0.82rem;cursor:pointer;font-family:'Inter',sans-serif;text-decoration:none}
-.contact-link:hover{border-color:var(--teal);color:var(--teal)}
-.footer{background:var(--lightbg);padding:1rem 2rem;text-align:center;font-size:11px;color:var(--muted);letter-spacing:1.5px;border-top:1px solid var(--border)}
-.carousel-section{background:var(--lightbg);padding:2.5rem 2rem}
-.carousel-inner-li{max-width:800px;margin:0 auto}
-.carousel-track-wrap{overflow:hidden;border-radius:12px}
-.carousel-track{display:flex;gap:16px;transition:transform 0.4s ease}
-.post-card{min-width:340px;max-width:340px;background:var(--white);border-radius:12px;border:1px solid var(--border);overflow:hidden;flex-shrink:0}
-.post-header{display:flex;align-items:center;gap:10px;padding:14px 16px 10px}
-.post-avatar{width:40px;height:40px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;font-family:Poppins,sans-serif;font-size:13px;font-weight:700;color:var(--green);flex-shrink:0}
-.post-name{font-size:13px;font-weight:500;color:var(--navy)}
-.post-role{font-size:11px;color:var(--muted)}
-.post-square-img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block}
-.post-body{padding:14px 16px}
-.post-text{font-size:12px;color:#3a3a3a;line-height:1.65;font-weight:300;max-height:100px;overflow:hidden;position:relative}
-.post-text::after{content:"";position:absolute;bottom:0;left:0;right:0;height:30px;background:linear-gradient(transparent,#fff)}
-.ctrl-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--border);background:var(--white);display:flex;align-items:center;justify-content:center;cursor:pointer;color:var(--navy);font-size:16px}
-.ctrl-btn:hover{background:var(--navy);color:var(--white)}
-.carousel-dots{display:flex;gap:6px;align-items:center}
-.cdot{width:7px;height:7px;border-radius:50%;background:var(--border);cursor:pointer;transition:all 0.2s}
-.cdot.active{background:var(--teal);width:20px;border-radius:4px}
-.featured{background:var(--white);border-bottom:1px solid var(--border);padding:2.5rem 2rem}
-.featured-inner{max-width:800px;margin:0 auto;border:1px solid var(--border);border-radius:8px;overflow:hidden}
-.featured-top{padding:1.8rem 2rem 1.6rem;border-left:4px solid var(--teal)}
-.featured-pub{display:flex;align-items:center;gap:10px;margin-bottom:1rem;flex-wrap:wrap}
-.featured-pub .pub-name{font-family:'Poppins',sans-serif;font-size:1.15rem;font-weight:800;color:var(--navy);letter-spacing:-0.3px}
-.featured-pill{display:inline-flex;align-items:center;gap:6px;background:#eaf5f1;color:#0F6E56;font-family:'Poppins',sans-serif;font-size:11px;font-weight:700;letter-spacing:0.5px;padding:5px 11px;border-radius:4px;text-transform:uppercase}
-.featured h2{font-family:'Poppins',sans-serif;font-size:1.35rem;font-weight:700;color:var(--navy);line-height:1.3;margin:0 0 0.6rem;max-width:560px}
-.featured h2 span{color:var(--green)}
-.featured .featured-sub{font-size:0.85rem;color:var(--muted);line-height:1.7;font-weight:300;max-width:540px;margin-bottom:1.3rem}
-.featured-btn{background:var(--green);color:var(--navy);font-family:'Poppins',sans-serif;font-size:0.83rem;font-weight:600;padding:11px 20px;border-radius:4px;border:none;text-decoration:none;display:inline-flex;align-items:center;gap:7px}
-.featured-btn:hover{background:#4dd490}
-.featured-rank{display:flex;border-top:1px solid var(--border)}
-.rank-cell{flex:1;text-align:center;padding:0.9rem 0.4rem;border-right:1px solid var(--border);font-size:0.72rem;color:var(--muted);font-weight:500}
-.rank-cell:last-child{border-right:none}
-.rank-cell.me{background:var(--lightbg)}
-.rank-cell .pos{font-family:'Poppins',sans-serif;font-size:0.78rem;color:#b0bcc7;font-weight:700;display:block;margin-bottom:2px}
-.rank-cell.me .pos{color:var(--green)}
-.rank-cell.me .nm{color:var(--navy);font-weight:600}
-@media(max-width:560px){.rank-cell{font-size:0.64rem}.featured h2{font-size:1.15rem}}
-.kit{background:var(--navy);padding:3rem 2rem;position:relative;overflow:hidden}
-.kit-inner{max-width:800px;margin:0 auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:2.5rem;align-items:center}
+.tl-tag{background:var(--lightbg);border:1px solid var(--border);border-radius:3px;font-size:.82rem;color:var(--navy);padding:3px 8px;font-weight:500}.kit{background:#1b5866;padding:clamp(48px,7vw,80px) max(5vw,20px);position:relative;overflow:hidden}
+.kit-inner{max-width:900px;margin:0 auto;display:grid;grid-template-columns:230px minmax(0,1fr);gap:2.5rem;align-items:center}
 .kit-cover{width:100%;display:block;border-radius:6px;box-shadow:0 14px 34px rgba(0,0,0,.35)}
 .kit .section-label{color:#7fc4d1}
 .kit h2{font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:700;line-height:1.25;color:var(--white);margin-bottom:.7rem}
@@ -140,43 +78,25 @@ body{font-family:'Inter',sans-serif;background:var(--lightbg);color:var(--navy)}
 .kit .g-recaptcha{grid-column:1/-1;min-height:78px}
 .kit [hidden]{display:none}
 @media(max-width:640px){.kit{padding:2.5rem 1.25rem}.kit-inner{grid-template-columns:minmax(0,1fr);gap:1.6rem}.kit-cover{width:150px}.kit-form{grid-template-columns:minmax(0,1fr)}}
+
+.kit h2{font-size:clamp(1.5rem,3vw,2rem)}.kit h2 span{color:inherit}.kit .section-label{color:#bfe6ec;font-size:.95rem;margin-bottom:.4rem}.kit p{font-size:1rem;color:#e2eff1}.kit li{font-size:.97rem}.kit-form label,.kit .kit-note{font-size:.88rem}
+@media(max-width:820px){.hero .w,.about,.end .w{grid-template-columns:minmax(0,1fr)}.gap{grid-template-columns:minmax(0,1fr)}.work{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:not(.btn){display:none}}
+@media(max-width:560px){.svc,.steps,.work{grid-template-columns:minmax(0,1fr)}.cta .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<div class="hero">
-  <div class="dot-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
-  <div class="logo-sub">Executive Admin | Systems &amp; Workflow Support</div>
-  <div class="hero-left-bar">
-    <h1>Your dedicated<br><span>Executive Admin</span><br>behind the scenes</h1>
-  </div>
-  <p class="hero-sub">It's not about doing more.<br>It's about <span>focusing on what matters.</span></p>
-</div>
-<div class="icons-wrap">
-  <div class="icons-bar">
-    <div class="icon-item"><div class="icon-circle"><i class="ti ti-clock"></i></div><div class="lbl">Focus on</div><div class="sub">Priorities</div></div>
-    <div class="icon-item"><div class="icon-circle"><i class="ti ti-checklist"></i></div><div class="lbl">Delegate</div><div class="sub">The rest</div></div>
-    <div class="icon-item"><div class="icon-circle"><i class="ti ti-chart-bar"></i></div><div class="lbl">Create time</div><div class="sub">To grow</div></div>
-    <div class="icon-item"><div class="icon-circle"><i class="ti ti-users"></i></div><div class="lbl">Build a business</div><div class="sub">That runs</div></div>
-  </div>
-</div>
-<div class="featured">
-  <div class="featured-inner">
-    <div class="featured-top">
-      <div class="section-label">As featured in</div>
-      <div class="featured-pub"><span class="pub-name">PeekWire</span><span class="featured-pill"><i class="ti ti-star"></i> Top 5 · 2026</span></div>
-      <h2>The <span>only independent specialist</span> ranked among the top executive admin services of 2026.</h2>
-      <p class="featured-sub">PeekWire named me alongside established agencies like BELAY and Worxbee. I'm the single solo practitioner on a list built for founders who want community management and CRM automation done right.</p>
-      <a href="https://peekwire.com/article/top-executive-admin-services-2026" target="_blank" rel="noopener" class="featured-btn">Read the feature <i class="ti ti-arrow-right"></i></a>
-    </div>
-    <div class="featured-rank">
-      <div class="rank-cell"><span class="pos">#1</span><span class="nm">BELAY</span></div>
-      <div class="rank-cell"><span class="pos">#2</span><span class="nm">ExecViva</span></div>
-      <div class="rank-cell"><span class="pos">#3</span><span class="nm">Worxbee</span></div>
-      <div class="rank-cell me"><span class="pos">#4</span><span class="nm">Bern Boclaras</span></div>
-      <div class="rank-cell"><span class="pos">#5</span><span class="nm">ProAssisting</span></div>
-    </div>
-  </div>
-</div>
+<nav><div class="w"><b>Bern Boclaras</b><a href="#services">Services</a><a href="#work">Work</a><a href="#about">About</a><a href="#free-kit">Free kit</a><a class="btn" href="https://calendly.com/bernboclaras/30min" target="_blank" rel="noopener">Book a call</a></div></nav>
+<header class="hero band"><div class="w"><div>
+<h1>You coach.<br>I keep your clients from going quiet.</h1>
+<p>Clients drift when a follow up slips, an email never goes out or nobody checks in. I take care of the follow up, emails, content and community, so they keep hearing from you between sessions.</p>
+<div class="cta"><a class="btn" href="https://calendly.com/bernboclaras/30min" target="_blank" rel="noopener">Book a free 30 minute call</a><a class="btn alt" href="#free-kit">Get the free kit</a></div>
+<div class="who"><img src="bern.jpg" alt="Bern Boclaras" width="54" height="54"><div><b>Bern Boclaras</b><br>Client care for coaches, working remotely from Davao, Philippines</div></div>
+</div><div class="feed"><h2>A new client's first 30 days</h2><ol><li><i class="ti ti-mail" aria-hidden="true"></i><div><span>Day 1</span><b>Welcome email with the next step</b></div></li><li><i class="ti ti-clipboard-list" aria-hidden="true"></i><div><span>Day 2</span><b>Short form about their goals</b></div></li><li><i class="ti ti-users" aria-hidden="true"></i><div><span>Day 3</span><b>Invited into the community by name</b></div></li><li><i class="ti ti-message-circle" aria-hidden="true"></i><div><span>Day 7</span><b>How was your first week?</b></div></li><li><i class="ti ti-heart-handshake" aria-hidden="true"></i><div><span>Day 30</span><b>Progress check and what comes next</b></div></li></ol><small>An example of what I set up and run for you.</small></div></div></header>
+<section class="band"><div class="w"><h2>Where clients usually go quiet</h2><p class="lead">It is rarely one big moment. It is four small gaps that are easy to miss in a busy week.</p>
+<div class="gaps"><div class="gap"><h3>A lead asks a question</h3><p class="no"><span>When it slips</span>Nobody replies for two days, and they book with someone else.</p><p class="ok"><span>With me on it</span>A reply goes out right away, and the follow up keeps going until they book or say no.</p></div><div class="gap"><h3>A new client pays</h3><p class="no"><span>When it slips</span>They wait and wonder what happens next.</p><p class="ok"><span>With me on it</span>They get a welcome message, a short form and a clear first week.</p></div><div class="gap"><h3>Weeks between sessions</h3><p class="no"><span>When it slips</span>They miss one session, then another, and go quiet.</p><p class="ok"><span>With me on it</span>They hear from you with check ins, useful emails and posts.</p></div><div class="gap"><h3>The program ends</h3><p class="no"><span>When it slips</span>The renewal date passes and nobody brings it up.</p><p class="ok"><span>With me on it</span>They get a progress check, a next step and a simple way to refer a friend.</p></div></div></div></section>
+<section class="band tint" id="services"><div class="w"><h2>What I take care of</h2><div class="svc"><div><i class="ti ti-repeat" aria-hidden="true"></i><h3>Client follow up</h3><p>Welcome messages, call reminders, check ins and no show emails, written in your voice and automated where it makes sense.</p></div><div><i class="ti ti-mail" aria-hidden="true"></i><h3>Emails and newsletters</h3><p>A regular newsletter and simple email sequences, drafted for your approval and sent on time.</p></div><div><i class="ti ti-speakerphone" aria-hidden="true"></i><h3>Social media content</h3><p>LinkedIn, Facebook and Instagram posts planned ahead, often from what you already say in your sessions.</p></div><div><i class="ti ti-users" aria-hidden="true"></i><h3>Community care</h3><p>Welcoming members, keeping conversations going and setting up events, on the platform you already use.</p></div></div>
+<p class="tools"><b>Also:</b> calendar, inbox and light admin. I work in the tools you already have, including GoHighLevel, Circle, Facebook, LinkedIn and Google Workspace.</p></div></section>
 <div class="kit" id="free-kit">
   <div class="kit-inner">
     <img class="kit-cover" src="kit-cover.jpg" alt="First page of The Client and Community Care Kit">
@@ -219,36 +139,15 @@ fetch('https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/take
   });
 })();
 </script>
-<div class="section">
-  <div class="section-label">What I do</div>
-  <h2>Services I offer</h2>
-  <div class="services-grid">
-    <div class="svc-card"><div class="svc-icon"><i class="ti ti-settings-automation"></i></div><h3>Systems &amp; Automation</h3><p>GoHighLevel CRM setup, pipeline management, and workflow automation so no lead falls through the cracks.</p></div>
-    <div class="svc-card"><div class="svc-icon"><i class="ti ti-users"></i></div><h3>Community &amp; CRM</h3><p>Circle.so community moderation, member engagement, and CRM organization to keep your community thriving.</p></div>
-    <div class="svc-card"><div class="svc-icon"><i class="ti ti-calendar"></i></div><h3>Executive Admin</h3><p>Calendar management, inbox handling, scheduling, and day-to-day admin tasks so you can focus on growth.</p></div>
-    <div class="svc-card"><div class="svc-icon"><i class="ti ti-speakerphone"></i></div><h3>Social Media Support</h3><p>Content scheduling, consistency management, and digital marketing support across your platforms.</p></div>
-  </div>
-</div>
-<hr class="divider">
-<div class="portfolio-section">
-  <div class="portfolio-inner">
-    <div class="section-label">Sample work</div>
-    <h2 style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:1.5rem">Portfolio</h2>
-    <div class="portfolio-grid">
-      <div class="port-card"><div class="port-thumb" style="height:auto;padding:0"><img src="circle1.png" alt="IZOZI Community" style="width:100%;height:220px;object-fit:cover;display:block"><span class="port-badge">Circle.so</span></div><div class="port-body"><h3>Community Management</h3><p>Managing the IZOZI Circle.so community with structured spaces, member engagement, and consistent content coordination.</p></div></div>
-      <div class="port-card"><div class="port-thumb" style="height:auto;padding:0"><img src="circle2.png" alt="PIM Circle Community" style="width:100%;height:220px;object-fit:cover;display:block"><span class="port-badge">Circle.so</span></div><div class="port-body"><h3>PIM Circle Community</h3><p>Managing PIM Circle, a private online community for Catholic school leaders with organized hubs and live events.</p></div></div>
-      <div class="port-card"><div class="port-thumb" style="height:auto;padding:0"><img src="workflow1.png" alt="GHL Workflow" style="width:100%;height:220px;object-fit:cover;display:block"><span class="port-badge">GoHighLevel</span></div><div class="port-body"><h3>Lead Automation Workflow</h3><p>Built a New Lead (Meta Ads) workflow in GoHighLevel with form trigger, pipeline stage move, tagging, and Slack notification.</p></div></div>
-      <div class="port-card"><div class="port-thumb" style="height:auto;padding:0"><img src="workflow2.png" alt="Onboarding Flow" style="width:100%;height:220px;object-fit:cover;display:block"><span class="port-badge">Automation</span></div><div class="port-body"><h3>Member Onboarding Flow</h3><p>Automated onboarding sequence for new members with timed emails achieving 69 to 76% open rates.</p></div></div>
-      <div class="port-card"><div class="port-thumb" style="height:auto;padding:0"><img src="social1.png" alt="Social Media" style="width:100%;height:220px;object-fit:cover;display:block"><span class="port-badge">Social Media</span></div><div class="port-body"><h3>Content & Scheduling</h3><p>Branded LinkedIn content and consistent social media scheduling for online presence.</p></div></div>
-      <div class="port-card"><div class="port-thumb" style="height:auto;padding:0"><img src="social2.png" alt="Social Media 2" style="width:100%;height:220px;object-fit:cover;display:block"><span class="port-badge">Social Media</span></div><div class="port-body"><h3>Digital Marketing Support</h3><p>Creating and managing branded social media content to maintain a consistent and professional online presence.</p></div></div>
-    </div>
-  </div>
-</div>
-<hr class="divider">
-<div class="section">
-  <div class="section-label">Background</div>
-  <h2>Experience</h2>
-  <div class="timeline">
+<section class="band"><div class="w"><h2>How we start</h2><ol class="steps"><li><h3>Pick one area</h3><p>We choose the gap that needs the most attention first.</p></li><li><h3>Share the basics</h3><p>You send me your brand details, access and any content you already have.</p></li><li><h3>Approve, then go</h3><p>I draft the first pieces, and nothing goes live until you say yes.</p></li></ol></div></section>
+<section class="band tint" id="work"><div class="w"><h2>Work I have done</h2><div class="work"><article><img src="work-onboarding.jpg" alt="Welcome emails that members open" loading="lazy"><span>Member onboarding</span><h3>Welcome emails that members open</h3><p>A timed sequence for new members, with open rates from 63% to 76% per email.</p></article><article><img src="work-leads.jpg" alt="New leads answered automatically" loading="lazy"><span>Lead follow up</span><h3>New leads answered automatically</h3><p>A GoHighLevel workflow that captures each ad lead, moves it into the pipeline and alerts the team.</p></article><article><img src="work-community.jpg" alt="A wellness community, organized" loading="lazy"><span>Community</span><h3>A wellness community, organized</h3><p>Clear spaces, member engagement and regular content for the IZOZI community.</p></article><article><img src="work-members.jpg" alt="A private space for school leaders" loading="lazy"><span>Community</span><h3>A private space for school leaders</h3><p>Organized hubs and live events for PIM Circle, a community for Catholic school leaders.</p></article><article><img src="work-content.jpg" alt="Posts planned ahead" loading="lazy"><span>Content</span><h3>Posts planned ahead</h3><p>Branded content scheduled so the page stays active every week.</p></article><article><img src="work-social.jpg" alt="One consistent look" loading="lazy"><span>Content</span><h3>One consistent look</h3><p>Social graphics that keep the same style from post to post.</p></article></div></div></section>
+<section class="press"><div class="w"><b>PeekWire</b><p>Ranked #4 in the top executive admin services of 2026, and the only independent specialist on the list.</p><a href="https://peekwire.com/article/top-executive-admin-services-2026" target="_blank" rel="noopener">Read the feature</a></div></section>
+<section class="band" id="about"><div class="w"><div class="about"><div><h2>Hi, I'm Bern</h2>
+<p>I work with coaches who are good at coaching and short on time for everything around it. The follow up, the newsletter, the community and the posts are where I come in.</p>
+<p>I have worked with international clients for more than 13 years, first as an English teacher, then in property management, and now in community management and marketing support. That taught me to be clear, be on time and notice when someone has gone quiet.</p>
+<p>I'm based in Davao, Philippines, and I work with clients in the United States.</p></div>
+<div class="video"><iframe title="Bern introduces herself" loading="lazy" src="https://player.vimeo.com/video/1191546174?badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay;fullscreen;picture-in-picture;clipboard-write;encrypted-media" style="position:absolute;inset:0;width:100%;height:100%;border:0" title="Bern Boclaras Executive Admin VA Introduction"></iframe></div></div>
+<details><summary>See my full experience</summary><div class="timeline">
     <div class="tl-item tl-current">
       <div class="tl-dot"></div>
       <div class="tl-date">Jan 2025 – Present · Global Virtual Experts · Remote</div>
@@ -282,159 +181,8 @@ fetch('https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/take
       <div class="tl-tags"><span class="tl-tag">University of Southeastern Philippines</span></div>
     </div>
   </div>
-</div>
-<hr class="divider">
-<div class="about">
-  <div class="inner">
-    <div style="display:flex;gap:2rem;align-items:flex-start;flex-wrap:wrap">
-      <img src="photo.jpg" alt="Bern Boclaras" style="width:140px;height:140px;border-radius:50%;object-fit:cover;border:3px solid var(--border);flex-shrink:0">
-      <div style="flex:1;min-width:200px">
-        <div class="section-label">About me</div>
-        <h2 style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:1rem">Hi, I'm Bern Boclaras</h2>
-        <p>I'm an <strong>Executive Admin VA based in Davao, Philippines</strong>, specializing in helping online business owners take the backend off their plate completely.</p>
-        <p>My expertise is in <strong>GoHighLevel, Circle.so, and AI-assisted workflows</strong>, the exact tools modern coaches and agency owners rely on. I don't just do tasks; I build systems that run without you.</p>
-        <p>With over <strong>13 years working with international clients</strong> across teaching, property management, and executive admin roles, I bring reliability, clear communication, and a structured approach to everything I do.</p>
-        <div class="stats">
-          <div class="stat"><div class="num">13+</div><div class="lbl">Years experience</div></div>
-          <div class="stat"><div class="num">100%</div><div class="lbl">Remote ready</div></div>
-          <div class="stat"><div class="num">GMT+8</div><div class="lbl">Timezone</div></div>
-        </div>
-      </div>
-    </div>
-  </div>
-</div>
-<hr class="divider">
-<div style="background:var(--white);padding:2.5rem 2rem">
-  <div style="max-width:800px;margin:0 auto">
-    <div class="section-label">Meet Bern</div>
-    <h2 style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:1.5rem">Watch my introduction</h2>
-    <div style="display:flex;gap:2rem;align-items:flex-start;flex-wrap:wrap">
-      <div style="flex:1.2;min-width:260px">
-        <div style="position:relative;padding-bottom:75%;height:0;border-radius:10px;overflow:hidden;border:1px solid var(--border);background:#000">
-          <iframe src="https://player.vimeo.com/video/1191546174?badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay;fullscreen;picture-in-picture;clipboard-write;encrypted-media" style="position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:177%;height:177%" title="Bern Boclaras Executive Admin VA Introduction"></iframe>
-        </div>
-      </div>
-      <div style="flex:1;min-width:200px;padding-top:0.5rem">
-        <h3 style="font-family:'Poppins',sans-serif;font-size:1.05rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem">Hi, I'm Bern. Let me introduce myself</h3>
-        <p style="font-size:0.85rem;color:var(--muted);line-height:1.7;font-weight:300;margin-bottom:1rem">In this short video, I walk you through who I am, what I do, and how I can help your business run more smoothly, so you can focus on growth.</p>
-        <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:1.2rem">
-          <div style="display:flex;align-items:center;gap:8px;font-size:0.82rem;color:var(--navy)"><div style="width:28px;height:28px;border-radius:50%;background:var(--lightbg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--teal);flex-shrink:0"><i class="ti ti-calendar-event"></i></div>Executive Admin & Scheduling</div>
-          <div style="display:flex;align-items:center;gap:8px;font-size:0.82rem;color:var(--navy)"><div style="width:28px;height:28px;border-radius:50%;background:var(--lightbg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--teal);flex-shrink:0"><i class="ti ti-users"></i></div>Community Management</div>
-          <div style="display:flex;align-items:center;gap:8px;font-size:0.82rem;color:var(--navy)"><div style="width:28px;height:28px;border-radius:50%;background:var(--lightbg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--teal);flex-shrink:0"><i class="ti ti-speakerphone"></i></div>Social Media & Digital Marketing</div>
-          <div style="display:flex;align-items:center;gap:8px;font-size:0.82rem;color:var(--navy)"><div style="width:28px;height:28px;border-radius:50%;background:var(--lightbg);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:14px;color:var(--teal);flex-shrink:0"><i class="ti ti-clock"></i></div>GMT+8 · Remote & Available</div>
-        </div>
-        <a href="https://calendly.com/bernboclaras/30min" style="display:inline-flex;align-items:center;gap:6px;background:var(--green);color:var(--navy);font-family:'Poppins',sans-serif;font-size:0.82rem;font-weight:600;padding:10px 18px;border-radius:4px;text-decoration:none">Book a discovery call →</a>
-      </div>
-    </div>
-  </div>
-</div>
-<div class="carousel-section">
-<div class="carousel-inner-li">
-  <div class="section-label" style="font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--teal);font-weight:500;margin-bottom:0.4rem">On LinkedIn</div>
-  <h2 style="font-family:'Poppins',sans-serif;font-size:1.5rem;font-weight:700;color:var(--navy);margin-bottom:1.5rem">Latest posts</h2>
-  <div class="carousel-track-wrap">
-    <div class="carousel-track" id="litrack">
-      <a href="https://www.linkedin.com/posts/bernboclaras_what-i-learned-this-week-sometimes-all-share-7478896347614654465-W1Pg/?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post8.png" alt="You just need someone to take a chance on you" class="post-square-img">
-        <div class="post-body"><div class="post-text">What I learned this week: Sometimes all it takes is someone willing to take a chance on you. You don't need 10 years of experience to do the job. You just need someone that will take a chance on you.</div></div>
-      </div></a>
-      <a href="https://www.linkedin.com/posts/bernboclaras_running-a-business-shouldnt-mean-doing-everything-activity-7462155136476401664-prVB?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post7.jpeg" alt="Why Business Owners Need a VA" class="post-square-img">
-        <div class="post-body"><div class="post-text">Running a business shouldn't mean doing everything yourself. A lot of business owners stay busy all day but still don't have enough time for growth. Not because they lack ideas. Because they're stuck handling everything on their own.</div></div>
-      </div></a>
-      <a href="https://www.linkedin.com/posts/bernboclaras_you-dont-need-more-time-you-need-better-activity-7454453341939617792-I8ji?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post1.jpeg" alt="Benefits of a Virtual Assistant" class="post-square-img">
-        <div class="post-body"><div class="post-text">You don't need more time. You need better support. Most business owners think they need to work more to grow. In reality, they're just stuck doing work they shouldn't be doing. A Virtual Assistant isn't just extra help. It's how you build systems that keep your business running without everything relying on you.</div></div>
-      </div></a>
-      <a href="https://www.linkedin.com/posts/bernboclaras_the-real-reason-youre-burnt-out-youre-activity-7455269699753275392-BqVI?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post2.jpeg" alt="Why You're Burnt Out" class="post-square-img">
-        <div class="post-body"><div class="post-text">The Real Reason You're Burnt Out. You're not burned out because you're doing something wrong. You're burned out because your business still depends on you for everything. That's the bottleneck. Working more isn't the solution. Building the right support is.</div></div>
-      </div></a>
-      <a href="https://www.linkedin.com/posts/bernboclaras_if-youre-doing-everything-yourself-your-activity-7455994483965485056-UW2N?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post3.jpeg" alt="Real Reason Your Business is Stuck" class="post-square-img">
-        <div class="post-body"><div class="post-text">If you're doing everything yourself, your business will eventually slow down. Not because you lack skill. Not because you lack ideas. Because you've hit your capacity. That's not a productivity problem. That's a support problem.</div></div>
-      </div></a>
-      <a href="https://www.linkedin.com/posts/bernboclaras_you-dont-need-more-hours-you-need-better-activity-7457103067889471488-_QnY?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post4.jpeg" alt="The 3-Task Rule" class="post-square-img">
-        <div class="post-body"><div class="post-text">You don't need more hours. You need better focus. Most business owners don't have a time problem. They have a priority problem. When everything feels important, nothing actually gets done. That's where the 3-Task Rule comes in.</div></div>
-      </div></a>
-      <a href="https://www.linkedin.com/posts/bernboclaras_what-i-learned-this-week-small-improvements-activity-7458571157714382848-1b7m?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post5.jpeg" alt="What I Learned This Week" class="post-square-img">
-        <div class="post-body"><div class="post-text">What I learned this week: Small improvements compound faster than we think. Clear systems reduce stress. Better workflows create focus. Consistency matters more than doing everything at once. Always learning. Always improving.</div></div>
-      </div></a>
-      <a href="https://www.linkedin.com/posts/bernboclaras_5-signs-its-time-to-delegate-and-scale-activity-7459618372167737344-x4cp?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFE5KCoBM__dHbpGw6fOkCxhihM5LjE6wDE" target="_blank" style="text-decoration:none;display:block">
-      <div class="post-card" style="cursor:pointer">
-        <div class="post-header"><div class="post-avatar">BB</div><div><div class="post-name">Bern Boclaras</div><div class="post-role">Executive Admin | Systems &amp; Workflow Support</div></div></div>
-        <img src="post6.jpeg" alt="5 Signs It's Time to Delegate" class="post-square-img">
-        <div class="post-body"><div class="post-text">5 Signs It's Time to Delegate and Scale. Doing everything yourself is slowing your growth. Working nights just to keep up. Tasks are slipping. No time for growth. Stuck in admin work. Progress feels inconsistent. That's not a strategy problem. It's a capacity problem.</div></div>
-      </div></a>
-    </div>
-  </div>
-  <div style="display:flex;align-items:center;justify-content:center;gap:12px;margin-top:1.2rem">
-    <button class="ctrl-btn" id="liprev"><i class="ti ti-arrow-left"></i></button>
-    <div class="carousel-dots">
-      <div class="cdot active" data-i="0"></div>
-      <div class="cdot" data-i="1"></div>
-      <div class="cdot" data-i="2"></div>
-      <div class="cdot" data-i="3"></div>
-      <div class="cdot" data-i="4"></div>
-      <div class="cdot" data-i="5"></div>
-      <div class="cdot" data-i="6"></div>
-      <div class="cdot" data-i="7"></div>
-    </div>
-    <button class="ctrl-btn" id="linext"><i class="ti ti-arrow-right"></i></button>
-  </div>
-  <script>
-    const litrack = document.getElementById("litrack");
-    const licards = litrack.querySelectorAll(".post-card");
-    const lidots = document.querySelectorAll(".cdot");
-    let licur = 0;
-    const litotal = licards.length;
-    function liGo(n) {
-      licur = (n + litotal) % litotal;
-      litrack.style.transform = "translateX(calc(-" + licur + " * (340px + 16px)))";
-      lidots.forEach(function(d, i) { d.classList.toggle("active", i === licur); });
-    }
-    document.getElementById("linext").onclick = function() { liGo(licur + 1); };
-    document.getElementById("liprev").onclick = function() { liGo(licur - 1); };
-    lidots.forEach(function(d) { d.onclick = function() { liGo(+d.dataset.i); }; });
-    setInterval(function() { liGo(licur + 1); }, 4000);
-  </script>
-  <div style="text-align:center;margin-top:1rem">
-    <a href="https://linkedin.com/in/bernboclaras" style="display:inline-flex;align-items:center;gap:6px;font-size:12px;color:var(--teal);text-decoration:none"><i class="ti ti-brand-linkedin"></i> Follow on LinkedIn for more</a>
-  </div>
-</div>
-</div>
-<hr class="divider">
-<div class="cta-band">
-  <div class="cta-inner">
-    <div class="cta-arrow"><i class="ti ti-arrow-right"></i></div>
-    <div class="cta-text">
-      <h3>Ready to free up <span>10+ hours a week</span> and focus on what drives results?</h3>
-      <p>Let's find the right support for your business.</p>
-    </div>
-    <a href="https://calendly.com/bernboclaras/30min" class="cta-btn">Book a discovery call →</a>
-  </div>
-</div>
-<div class="contact-links">
-  <a href="https://linkedin.com/in/bernboclaras" class="contact-link"><i class="ti ti-brand-linkedin"></i>LinkedIn</a>
-  <a href="mailto:bernboclaras@gmail.com" class="contact-link"><i class="ti ti-mail"></i>Send an email</a>
-  <a href="https://calendly.com/bernboclaras/30min" class="contact-link"><i class="ti ti-calendar"></i>Book a call</a>
-</div>
-<div class="footer">BERN BOCLARAS · EXECUTIVE ADMIN VA · DAVAO, PHILIPPINES</div>
+</details></div></section>
+<section class="end band"><div class="w"><div><h2>Which part slips first when your week gets busy?</h2><p>Tell me on a free 30 minute call, and we will look at what to fix first.</p></div><a class="btn" href="https://calendly.com/bernboclaras/30min" target="_blank" rel="noopener">Book a free call</a></div></section>
+<footer><div class="w"><span>Bern Boclaras, Davao, Philippines</span><a href="https://linkedin.com/in/bernboclaras">LinkedIn</a><a href="mailto:bern@bernboclaras.com">bern@bernboclaras.com</a></div></footer>
 </body>
 </html>
