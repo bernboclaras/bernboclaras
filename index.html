@@ -46,7 +46,7 @@ nav .w{display:flex;align-items:center;gap:26px;min-height:62px}nav b{font:700 1
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:2rem;list-style:none}.steps li{border-top:4px solid var(--green);padding-top:14px}.steps p{color:var(--muted);font-size:.97rem;margin-top:4px}
 .work{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px;margin-top:2rem}.work img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--border);border-radius:8px;background:#fff;margin-bottom:12px}.work span{font-size:.84rem;color:#1d6d7c;font-weight:500}.work p{font-size:.93rem;color:var(--muted);margin-top:3px}
 .press{border-block:1px solid var(--border)}.press .w{display:flex;flex-wrap:wrap;align-items:center;gap:14px 32px;padding-block:26px}.press b{font:800 1.2rem 'Poppins',sans-serif}.press p{flex:1 1 320px;font-size:.97rem}.press a{font-weight:500;color:#1d6d7c}
-.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}.about p{margin-top:1rem}.video{position:relative;aspect-ratio:4/3;background:var(--navy);border-radius:12px;overflow:hidden}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:start}.about p{margin-top:1rem}.me{width:100%;max-width:400px;height:auto;aspect-ratio:1;object-fit:cover;border-radius:12px;justify-self:end}.btn.li{margin-top:1.5rem;gap:9px;background:none;color:var(--navy);border:1.5px solid var(--navy)}.btn.li:hover{background:var(--lightbg)}.btn.li i{font-size:21px}
 details{margin-top:2.4rem;border-top:1px solid var(--border);padding-top:1.1rem}summary{cursor:pointer;font:600 1.05rem 'Poppins',sans-serif;min-height:44px}details .timeline{margin-top:1.2rem}
 .posts{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:1.8rem;padding-bottom:12px}.posts a{flex:0 0 min(270px,74vw);scroll-snap-align:start}.posts img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:10px;border:1px solid var(--border)}
 .end{background:var(--navy);color:#fff}.end .w{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center}.end p{color:#d3dee7;margin-top:.6rem;max-width:56ch}
@@ -88,7 +88,7 @@ footer{padding:26px 0;font-size:.92rem;color:var(--muted)}footer .w{display:flex
 @media(max-width:640px){.kit{padding:2.5rem 1.25rem}.kit-inner{grid-template-columns:minmax(0,1fr);gap:1.6rem}.kit-cover{width:150px}.kit-form{grid-template-columns:minmax(0,1fr)}}
 
 .kit h2{font-size:clamp(1.5rem,3vw,2rem)}.kit h2 span{color:inherit}.kit .section-label{color:#bfe6ec;font-size:.95rem;margin-bottom:.4rem}.kit p{font-size:1rem;color:#e2eff1}.kit li{font-size:.97rem}.kit-form label,.kit .kit-note{font-size:.88rem}
-@media(max-width:820px){.hero .w,.about,.end .w{grid-template-columns:minmax(0,1fr)}.gap{grid-template-columns:minmax(0,1fr)}.work{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:not(.btn){display:none}}
+@media(max-width:820px){.me{justify-self:start}.hero .w,.about,.end .w{grid-template-columns:minmax(0,1fr)}.gap{grid-template-columns:minmax(0,1fr)}.work{grid-template-columns:repeat(2,minmax(0,1fr))}nav a:not(.btn){display:none}}
 @media(max-width:560px){.svc,.steps,.work{grid-template-columns:minmax(0,1fr)}.cta .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -153,15 +153,16 @@ fetch('https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/take
 <section class="band" id="about"><div class="w"><div class="about"><div><h2>Hi, I'm Bern</h2>
 <p>I work with coaches who are good at coaching and short on time for everything around it. The follow up, the newsletter, the community and the posts are where I come in.</p>
 <p>I have worked with international clients for more than 13 years, first as an English teacher, then in property management, and now in community management and marketing support. That taught me to be clear, be on time and notice when someone has gone quiet.</p>
-<p>I'm based in Davao, Philippines, and I work with clients in the United States.</p></div>
-<div class="video"><iframe title="Bern introduces herself" loading="lazy" src="https://player.vimeo.com/video/1191546174?badge=0&autopause=0&player_id=0&app_id=58479" frameborder="0" allow="autoplay;fullscreen;picture-in-picture;clipboard-write;encrypted-media" style="position:absolute;inset:0;width:100%;height:100%;border:0" title="Bern Boclaras Executive Admin VA Introduction"></iframe></div></div>
+<p>I'm based in Davao, Philippines, and I work with clients in the United States.</p>
+<a class="btn li" href="https://www.linkedin.com/in/bernboclaras/" target="_blank" rel="noopener"><i class="ti ti-brand-linkedin" aria-hidden="true"></i>Connect with me on LinkedIn</a></div>
+<img class="me" src="bern.jpg" alt="Bern Boclaras" width="640" height="640" loading="lazy"></div>
 <details><summary>See my full experience</summary><div class="timeline">
     <div class="tl-item tl-current">
       <div class="tl-dot"></div>
       <div class="tl-date">Jan 2025 – Present · Global Virtual Experts · Remote</div>
-      <div class="tl-role">Executive Admin Assistant / Community Manager</div>
+      <div class="tl-role">Community Manager and Marketing Support</div>
       <div class="tl-company">Freelance · United States</div>
-      <div class="tl-desc">Supporting founders and teams by managing Circle.so communities, handling GoHighLevel CRM and workflow automation, overseeing Facebook and Instagram content, and providing proactive executive and operational support.</div>
+      <div class="tl-desc">I manage online communities, welcome new members, set up events and create content for Facebook and Instagram. I also build email campaigns and follow up workflows in GoHighLevel.</div>
       <div class="tl-tags"><span class="tl-tag">GoHighLevel</span><span class="tl-tag">Circle.so</span><span class="tl-tag">CRM</span><span class="tl-tag">Automation</span><span class="tl-tag">Community Management</span></div>
     </div>
     <div class="tl-item">
@@ -169,7 +170,7 @@ fetch('https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/take
       <div class="tl-date">Apr 2022 – Dec 2025 · 3 years 9 months · Remote</div>
       <div class="tl-role">Property Manager</div>
       <div class="tl-company">MAF Management · Part-time · United States</div>
-      <div class="tl-desc">Supported daily operations as an Executive Admin within property management, organizing and streamlining administrative processes, managing communications, and coordinating tasks to keep day-to-day activities structured and on track.</div>
+      <div class="tl-desc">Handled day to day communication, follow up and scheduling for a US property management company.</div>
       <div class="tl-tags"><span class="tl-tag">Operations</span><span class="tl-tag">Admin Support</span><span class="tl-tag">Communications</span><span class="tl-tag">Task Coordination</span></div>
     </div>
     <div class="tl-item">
@@ -177,7 +178,7 @@ fetch('https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/take
       <div class="tl-date">Mar 2012 – Dec 2022 · 10 years 10 months · Remote</div>
       <div class="tl-role">English Second Language Teacher</div>
       <div class="tl-company">RareJob Philippines, Inc. · Full-time</div>
-      <div class="tl-desc">Taught English to Japanese students for over 10 years, building structured workflows for lesson planning, student progress tracking, and communication. Developed strong time management, cross-cultural communication, and organizational systems.</div>
+      <div class="tl-desc">Taught English one to one to students in Japan for over 10 years, tracking their progress and keeping them motivated between lessons.</div>
       <div class="tl-tags"><span class="tl-tag">Workflow Systems</span><span class="tl-tag">International Clients</span><span class="tl-tag">Communication</span><span class="tl-tag">Organization</span></div>
     </div>
     <div class="tl-item">
@@ -191,6 +192,6 @@ fetch('https://assets.mailerlite.com/jsonp/2897573/forms/208454717508945796/take
   </div>
 </details></div></section>
 <section class="end band"><div class="w"><div><h2>Which part slips first when your week gets busy?</h2><p>Tell me on a free 30 minute call, and we will look at what to fix first.</p></div><a class="btn" href="https://calendly.com/bernboclaras/30min" target="_blank" rel="noopener">Book a free call</a></div></section>
-<footer><div class="w"><span>Bern Boclaras, Davao, Philippines</span><a href="https://linkedin.com/in/bernboclaras">LinkedIn</a><a href="mailto:bern@bernboclaras.com">bern@bernboclaras.com</a></div></footer>
+<footer><div class="w"><span>Bern Boclaras, Davao, Philippines</span><a href="https://www.linkedin.com/in/bernboclaras/" target="_blank" rel="noopener">LinkedIn</a><a href="mailto:bern@bernboclaras.com">bern@bernboclaras.com</a></div></footer>
 </body>
 </html>
